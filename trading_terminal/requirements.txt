@@ -1,0 +1,7 @@
+streamlit
+kiteconnect
+pandas
+numpy
+plotly
+scikit-learn
+websocket-client
